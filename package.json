@@ -11,7 +11,6 @@
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
     "cov:local": "jest --coverage --testFailureExitCode=0"
-
   },
   "dependencies": {
     "@headlessui/react": "^2.2.4",
@@ -19,7 +18,7 @@
     "@reduxjs/toolkit": "^2.8.2",
     "axios": "^1.9.0",
     "lucide-react": "^0.511.0",
-    "next": "15.3.2",
+    "next": "15.3.8",
     "qs": "^6.14.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
